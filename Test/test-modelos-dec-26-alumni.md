@@ -90,7 +90,7 @@
 * C. El componente `ConfigMap` de Kubernetes es el encargado de convertir los JSON recibidos en tensores optimizados antes de pasarlos a la GPU.
 * D. El demonio `kube-proxy` analiza la distribución estadística de las predicciones para enrutar tráfico automáticamente hacia el mejor modelo.
 
-**Respuesta:A, B ??** 
+**Respuesta:A, B** 
 
 **11. Al monitorizar un modelo en producción con Prometheus y Grafana, ¿qué indicadores reflejan degradación de datos o del rendimiento estadístico del modelo?**
 * A. Un cambio sostenido en la distribución de las features de entrada respecto a la línea base de entrenamiento (Data Drift).
@@ -130,7 +130,7 @@
 * C. `Entity` almacena físicamente las tablas de hiperparámetros de entrenamiento en un bucket S3 cifrado para su uso en MLflow.
 * D. `FeatureView` actúa como el balanceador de carga de Kubernetes que redirige las peticiones HTTP hacia el servidor Redis de Feast.
 
-**Respuesta: A, B??** 
+**Respuesta: A, B** 
 
 **16. ¿Qué ocurre en Feast al ejecutar el comando `feast materialize`?**
 * A. Compila el código Python de las transformaciones de features en una imagen Docker lista para desplegarse en el clúster de KServe.
