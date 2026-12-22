@@ -65,7 +65,7 @@ jobs:
             {{- end }}
           
       - name: Push API Docker Image
-        run: docker push $IMAGE_NAME
+        run: docker push mlops-exam-api
         
       # ----------------------------------------------------------------------
       # 2. WEB: CONSTRUCCIÓN, ESCANEO Y PUSH
@@ -97,7 +97,7 @@ jobs:
             {{- end }}
 
       - name: Push Web Docker Image
-        run: docker push $IMAGE_NAME
+        run: docker push mlops-exam-web
       
       - name: Deploy to GKE
         run: |
